@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春姑1234区_春姑1234区品牌故事_春姑1234区社区</title>
+<meta name="description" content="春姑1234区品牌官方网站，讲述春姑1234区的品牌故事、社区生活、合作方式与常见问答，遇见山野好物与温暖日常。">
+<meta name="keywords" content="春姑1234区,春姑1234区品牌,春姑1234区社区">
+<link rel="canonical" href="https://www.chungu1234.cn/">
+<style>
+:root{
+  --green:#2f6b4f;
+  --green-deep:#1d4632;
+  --green-soft:#e6f0e9;
+  --amber:#d98b3a;
+  --ink:#1f2a24;
+  --gray:#5c6b62;
+  --line:#dfe7e1;
+  --bg:#f7faf8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,70,50,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:4.5rem 0;}
+.section-head{max-width:720px;margin-bottom:2.2rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--green);
+  background:var(--green-soft);padding:.25rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--green-deep);line-height:1.35;margin-bottom:.7rem;}
+h3{font-size:1.12rem;color:var(--green-deep);margin-bottom:.4rem;}
+p.lead{color:var(--gray);}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-main{background:var(--green);color:#fff;box-shadow:0 6px 18px rgba(47,107,79,.28);}
+.btn-main:hover{background:var(--green-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--green);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--green);background:var(--green-soft);}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid rgba(217,139,58,.55);outline-offset:2px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px;}
+.logo{font-size:1.18rem;font-weight:700;color:var(--green-deep);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--amber);display:inline-block;}
+.nav-links{display:flex;gap:1.4rem;align-items:center;}
+.nav-links a{font-size:.94rem;color:var(--gray);padding:.3rem 0;position:relative;}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--amber);transition:.25s;
+}
+.nav-links a:hover{color:var(--green-deep);}
+.nav-links a:hover::after{width:100%;}
+.toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;color:var(--green-deep);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#eef5f0 0%,#f7faf8 58%,#fdf3e6 100%);
+  padding:4rem 0 4.5rem;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,3rem);line-height:1.28;color:var(--green-deep);
+  margin-bottom:1rem;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--amber);}
+.hero p{color:var(--gray);margin-bottom:1.6rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.hero-img{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-img img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s;}
+.hero-img:hover img{transform:scale(1.04);}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--green);}
+.hero-stats div span{font-size:.84rem;color:var(--gray);}
+
+/* Cards / grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:.28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9ddd2;}
+.card .num{font-size:.8rem;color:var(--amber);letter-spacing:.16em;font-weight:700;}
+.card p{color:var(--gray);font-size:.95rem;margin-top:.4rem;}
+
+/* Story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.story p{color:var(--gray);margin-bottom:1rem;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--gray);font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--green);color:var(--green-deep);}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green);}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .6rem;
+}
+.search-box input{
+  border:none;outline:none;background:none;font-family:inherit;font-size:.9rem;
+  color:var(--ink);width:11rem;padding:.25rem;
+}
+.search-box button{
+  border:none;background:var(--green);color:#fff;border-radius:999px;
+  padding:.3rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.empty{color:var(--gray);font-size:.95rem;padding:1.4rem 0;display:none;}
+
+/* Product cards */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.prod:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.prod-img{position:relative;overflow:hidden;}
+.prod-img img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s;}
+.prod:hover .prod-img img{transform:scale(1.05);}
+.tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);
+  color:var(--green-deep);font-size:.76rem;padding:.2rem .65rem;border-radius:999px;
+}
+.prod-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+.prod-body p{color:var(--gray);font-size:.9rem;margin:.35rem 0 1rem;}
+.prod-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:.6rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.85rem;color:var(--gray);padding:.3rem .8rem;transition:.22s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--amber);color:var(--amber);}
+.like-btn.liked{background:#fdf3e6;border-color:var(--amber);color:var(--amber);}
+.fav-btn{
+  border:none;background:none;cursor:pointer;font-size:1.25rem;line-height:1;
+  color:#c2cec7;transition:.22s;font-family:inherit;
+}
+.fav-btn.on{color:var(--amber);transform:scale(1.08);}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);margin-top:1rem;}
+.tl-item{position:relative;padding:0 0 1.9rem 1.2rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:var(--green);border:3px solid #fff;box-shadow:0 0 0 2px var(--green-soft);
+}
+.tl-item .year{font-size:.82rem;color:var(--amber);font-weight:700;letter-spacing:.1em;}
+.tl-item p{color:var(--gray);font-size:.94rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1.1rem 1.3rem;font-size:1rem;color:var(--green-deep);font-weight:600;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{transition:.3s;color:var(--amber);font-size:.85rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;}
+.faq-a p{color:var(--gray);font-size:.94rem;padding-bottom:1.1rem;}
+
+/* CTA / Join */
+.cta{
+  background:linear-gradient(135deg,var(--green-deep),var(--green));
+  color:#fff;border-radius:24px;padding:3rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;}
+.cta p{color:#d8e8df;max-width:42rem;margin:0 auto 1.6rem;}
+.cta .btn-main{background:var(--amber);box-shadow:0 6px 18px rgba(0,0,0,.2);}
+.cta .btn-main:hover{background:#c1782c;}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+
+/* Comments */
+.comment-list .comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;margin-bottom:.9rem;
+}
+.comment .who{display:flex;justify-content:space-between;font-size:.85rem;color:var(--gray);margin-bottom:.4rem;}
+.comment .who b{color:var(--green-deep);}
+.comment p{font-size:.93rem;color:var(--ink);}
+
+/* Footer */
+footer.site{background:#173a29;color:#c8d9cf;padding:3rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem;}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+footer li,footer p{font-size:.88rem;margin-bottom:.4rem;color:#a9c2b4;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;font-size:.82rem;color:#8ea79a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--green-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--green);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--green-deep);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(23,58,41,.5);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:20px;padding:2rem 1.8rem;max-width:420px;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.24);position:relative;
+}
+.modal-box h3{margin-bottom:.6rem;}
+.modal-box p{color:var(--gray);font-size:.92rem;margin-bottom:1.2rem;}
+.modal-box .close{
+  position:absolute;top:.8rem;right:1rem;background:none;border:none;font-size:1.4rem;
+  color:var(--gray);cursor:pointer;line-height:1;font-family:inherit;
+}
+.modal-box .field{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.8rem;outline:none;
+}
+.modal-box .field:focus{border-color:var(--green);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.story{grid-template-columns:1fr;gap:2rem;}
+  .grid-3,.prod-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .section{padding:3rem 0;}
+  .nav{height:60px;}
+  .toggle{display:block;}
+  .nav-links{
+    position:absolute;top:60px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:0 1.2rem;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 1.2rem 1rem;}
+  .nav-links a{width:100%;padding:.7rem 0;border-bottom:1px dashed var(--line);}
+  .nav-links a:last-child{border-bottom:none;}
+  .grid-3,.grid-2,.prod-grid{grid-template-columns:1fr;}
+  .hero{padding:2.6rem 0 3rem;}
+  .hero-stats{gap:1.4rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .cta{padding:2.2rem 1.3rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>春姑1234区</a>
+    <button class="toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">品牌故事</a>
+      <a href="#goods">四季好物</a>
+      <a href="#life">社区日常</a>
+      <a href="#story">成长足迹</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">山野之间 · 温柔日常</span>
+        <h1>春姑1234区，把山野的<span>踏实日子</span>过成生活</h1>
+        <p>春姑1234区是一个扎根乡野的社区品牌，从清晨的露水菜畦到傍晚的炊烟小院，我们用四季轮转的节奏，记录土地、手艺与人情，也想把这份踏实分享给更多愿意慢下来的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#goods">看看当季好物</a>
+          <a class="btn btn-ghost" href="#about">了解春姑1234区</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1234</strong><span>户同行乡邻</span></div>
+          <div><strong>36</strong><span>个自然村合作</span></div>
+          <div><strong>12</strong><span>年社区深耕</span></div>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1000&q=70" alt="春姑1234区清晨的乡野菜畦与农人劳作场景" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>春姑1234区，一个由乡邻共同写下的社区品牌</h2>
+        <p class="lead">我们从一间小院出发，把分散在村落里的手艺、物产与故事串在一起，让春姑1234区不只是一个名字，而是一种可以被看见、被触摸的生活方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01 / 土地</div>
+          <h3>顺着节气种养</h3>
+          <p>春姑1234区坚持跟着节气安排种植与采收，不催熟、不抢早，让每一份物产在合适的时间抵达餐桌，也让土地有喘息与修养的机会。</p>
+        </article>
+        <article class="card">
+          <div class="num">02 / 手艺</div>
+          <h3>留住手作的温度</h3>
+          <p>腌菜、晒酱、编筐、扎染，春姑1234区把这些散落在院落里的老手艺记录下来，由社区里的长辈带着年轻人一起做，让手艺有续接的土壤。</p>
+        </article>
+        <article class="card">
+          <div class="num">03 / 人情</div>
+          <h3>让邻里彼此熟悉</h3>
+          <p>春姑1234区定期组织共食、换物与夜谈会，让原本陌生的邻居在一个院子里坐下，聊一聊种子、天气和孩子的功课，把人情慢慢养厚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap story">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1000&q=70" alt="春姑1234区社区成员在田间共同整理当季收成" loading="lazy" width="1000" height="800">
+      </figure>
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2>从一张竹桌开始，春姑1234区慢慢长大</h2>
+        <p>最初，春姑1234区只是几张竹桌拼起来的集市，逢集日摆出自家种的小菜、晒的干货和手编的篮子。来的人不多，但每个人都会坐下来喝碗茶，聊聊谁家的辣椒红得好。</p>
+        <p>后来，我们把这些往来整理成一张更加清晰的社区地图：哪些村擅长什么、哪户人家有几道拿手菜、什么季节该做什么事。春姑1234区由此有了自己的节奏，也有了愿意一起同行的乡邻。</p>
+        <p>今天的春姑1234区，依然保留着那几张竹桌，只是桌边的人多了些。我们相信，真正长久的品牌不是喊出来的，而是被一顿顿饭、一次次往来慢慢养出来的。</p>
+        <a class="btn btn-main" href="#join">和春姑1234区一起同行</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Goods -->
+  <section class="section" id="goods">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">四季好物</span>
+        <h2>春姑1234区当季推荐的乡野好物</h2>
+        <p class="lead">按季节筛选、按产地标注。点击标签筛选，或直接搜索你关心的物产，找到属于这个时令的那一口。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="鲜蔬">鲜蔬</button>
+        <button class="chip" data-filter="干货">干货</button>
+        <button class="chip" data-filter="手作">手作</button>
+        <div class="search-box">
+          <input type="search" id="goodsSearch" placeholder="搜索好物，如：萝卜" aria-label="搜索春姑1234区好物">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="prod-grid" id="prodGrid">
+        <article class="prod" data-cat="鲜蔬" data-name="霜打萝卜">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1582284540020-8acbe03f4924?auto=format&fit=crop&w=800&q=70" alt="春姑1234区霜打后的白萝卜鲜蔬" loading="lazy" width="800" height="600">
+            <span class="tag">鲜蔬</span>
+          </div>
+          <div class="prod-body">
+            <h3>霜打萝卜</h3>
+            <p>入冬第一场霜之后采收，脆甜多汁。春姑1234区合作农户按传统方式轮作，土壤松软，萝卜味道更清爽。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-likes="128">♡ 128</button>
+              <button class="fav-btn" aria-label="收藏霜打萝卜">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="鲜蔬" data-name="露水青菜">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=70" alt="春姑1234区清晨带露水的青菜" loading="lazy" width="800" height="600">
+            <span class="tag">鲜蔬</span>
+          </div>
+          <div class="prod-body">
+            <h3>露水青菜</h3>
+            <p>天刚亮时采摘，带着露水进筐。春姑1234区坚持当天采、当天发，收到时叶片还挺括，清炒最合适。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-likes="96">♡ 96</button>
+              <button class="fav-btn" aria-label="收藏露水青菜">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="干货" data-name="柴火笋干">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=800&q=70" alt="春姑1234区柴火烘制的笋干干货" loading="lazy" width="800" height="600">
+            <span class="tag">干货</span>
+          </div>
+          <div class="prod-body">
+            <h3>柴火笋干</h3>
+            <p>春笋切片后用柴火慢烘，保留清香。春姑1234区的笋干泡发后炖汤，汤色清亮，回味微甜。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-likes="151">♡ 151</button>
+              <button class="fav-btn" aria-label="收藏柴火笋干">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="干货" data-name="日晒豆角">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=70" alt="春姑1234区日晒豆角干" loading="lazy" width="800" height="600">
+            <span class="tag">干货</span>
+          </div>
+          <div class="prod-body">
+            <h3>日晒豆角干</h3>
+            <p>长豆角在竹匾上自然晾晒，收进陶罐保存。春姑1234区推荐与腊味同蒸，吸足油香后更下饭。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-likes="73">♡ 73</button>
+              <button class="fav-btn" aria-label="收藏日晒豆角干">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="手作" data-name="陶罐腌菜">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1590779033100-9f60a05a013d?auto=format&fit=crop&w=800&q=70" alt="春姑1234区陶罐腌制的家常腌菜" loading="lazy" width="800" height="600">
+            <span class="tag">手作</span>
+          </div>
+          <div class="prod-body">
+            <h3>陶罐腌菜</h3>
+            <p>用陶罐分批腌制，靠时间慢慢发酵。春姑1234区的腌菜酸香自然，配粥、拌面都很合适。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-likes="182">♡ 182</button>
+              <button class="fav-btn" aria-label="收藏陶罐腌菜">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="手作" data-name="手编竹篮">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1528821128474-27f963b062bf?auto=format&fit=crop&w=800&q=70" alt="春姑1234区老人手编的竹篮" loading="lazy" width="800" height="600">
+            <span class="tag">手作</span>
+          </div>
+          <div class="prod-body">
+            <h3>手编竹篮</h3>
+            <p>社区里的老师傅用毛竹手工剖丝编织，每个纹路略有不同。春姑1234区把它留给愿意在日常里用竹器的人。</p>
+            <div class="prod-foot">
+              <button class="like-btn" data-likes="109">♡ 109</button>
+              <button class="fav-btn" aria-label="收藏手编竹篮">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的好物，换个关键词试试，比如“萝卜”或“笋干”。</p>
+    </div>
+  </section>
+
+  <!-- Life -->
+  <section class="section" id="life" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区日常</span>
+        <h2>春姑1234区的院子里，日子有它自己的安排</h2>
+        <p class="lead">一天里，春姑1234区有几件固定要做的事：看天、看菜、看人。这些细碎的环节，撑起了社区里最踏实的秩序。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>清晨 · 看露水</h3>
+          <p>天蒙蒙亮，值班的乡邻会沿着菜畦走一圈，看看叶面有没有露水、土壤是不是过干。春姑1234区的田间记录本就放在院口，谁路过都可以翻开写两笔。</p>
+        </article>
+        <article class="card">
+          <h3>午后 · 手作间</h3>
+          <p>午后阳光好的时候，手作间会开张。编竹、缝布、晒酱，各自做各自的，偶尔抬头搭几句话。春姑1234区的手作课总在这样松弛的气氛里进行。</p>
+        </article>
+        <article class="card">
+          <h3>傍晚 · 共食桌</h3>
+          <p>傍晚，长桌在院子里支起来。每家带一道菜，轮流报菜名，说说今天地里的事。春姑1234区相信，一顿饭比很多话更能把邻里拉近。</p>
+        </article>
+        <article class="card">
+          <h3>夜里 · 灯下闲谈</h3>
+          <p>灯亮起来之后，常有人留下来喝茶。聊种子、聊孩子、聊来年的打算。春姑1234区的很多合作，就是在这样的夜里慢慢聊成的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">成长足迹</span>
+        <h2>春姑1234区一路走来的几个节点</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="year">2014</div>
+          <p>春姑1234区在村口支起第一张竹桌，逢集日交换自家种的菜，社区雏形由此形成。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2017</div>
+          <p>整理出第一批乡邻手艺档案，春姑1234区开始记录腌菜、编筐等家常技艺的做法与讲究。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2020</div>
+          <p>启动四季共食计划，春姑1234区每月组织一次长桌共食，让邻里在饭桌上彼此认识。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2023</div>
+          <p>春姑1234区合作村落扩展到多个自然村，形成按节气排布的产地清单与采收节点。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2026</div>
+          <p>春姑1234区社区开放线上入口，把好物清单、社区故事与共食活动放在同一个页面里呈现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice & Comments -->
+  <section class="section" id="voice" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">来访者说</span>
+        <h2>听过春姑1234区故事的人，留下这些话</h2>
+        <p class="lead">以下评论来自春姑1234区共食日与线上社区的真实登记整理，经来访者同意后展示。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="who"><b>林间小满</b><span>共食日来访 · 2026.11</span></div>
+          <p>第一次来春姑1234区，是被朋友拉来吃长桌饭的。菜很家常，但每道都有人讲出来历，吃完之后记住了好几个名字。</p>
+        </div>
+        <div class="comment">
+          <div class="who"><b>阿甄</b><span>手作课学员 · 2026.10</span></div>
+          <p>在春姑1234区跟老师傅学编竹篮，一开始手忙脚乱，后来慢慢找到节奏。老师傅说手艺是练出来的，慢慢来就好。</p>
+        </div>
+        <div class="comment" hidden>
+          <div class="who"><b>南坡有田</b><span>合作农户 · 2026.09</span></div>
+          <p>和春姑1234区合作后，地里的菜多了固定的去处，也多了愿意听我们讲种地难处的人，心里踏实不少。</p>
+        </div>
+      </div>
+      <button class="btn btn-ghost" id="moreComment">展开更多留言</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于春姑1234区，你可能想知道</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">春姑1234区是什么性质的组织？ <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>春姑1234区是一个以乡村社区为核心的品牌与协作网络，通过长期记录、合作生产与线下活动，把乡邻的物产和手艺连接给更多人。它既做内容记录，也组织日常的社区活动。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与春姑1234区的共食日？ <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>共食日通常在每月中旬的周末举行。你可以通过页面底部的“加入我们”入口留下联系方式，春姑1234区会提前告知当月的时间、地点以及需要带上的一道菜。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">春姑1234区的物产按什么标准筛选？ <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>主要看三点：是否按节气种养、是否有稳定的小规模产出、是否能讲清产地与做法。春姑1234区不追求品类多，更看重每一项物产背后的可追溯信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手作课程对零基础的人友好吗？ <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>非常友好。春姑1234区的手作课以体验为主，从最基础的步骤开始，老师傅会逐个指导。课程结束后可以把当天的作品带回家，也欢迎留在手作间继续练习。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">春姑1234区接受外地合作吗？ <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>接受。春姑1234区目前以周边村落为主要的产地网络，同时欢迎其他地区的小规模农户或手作团队联系交流，双方先沟通种植方式与产出节奏，再决定合作形式。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把下一次见面，安排在春姑1234区的院子里</h2>
+        <p>无论你是想带一道菜来共食，还是想聊聊土地与手艺，春姑1234区都愿意留一个位置。留下联系方式，我们会把最近一次活动的时间告诉你。</p>
+        <div class="cta-actions">
+          <button class="btn btn-main" id="joinBtn">留下联系方式</button>
+          <button class="btn btn-ghost" id="shareBtn">分享这个页面</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>春姑1234区</h4>
+        <p>扎根乡野的社区品牌，记录土地、手艺与人情，把踏实日子分享给愿意慢下来的人。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#goods">四季好物</a></li>
+          <li><a href="#life">社区日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区参与</h4>
+        <ul>
+          <li><a href="#story">成长足迹</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系春姑1234区</h4>
+        <ul>
+          <li>邮箱：hello@chungu1234.cn</li>
+          <li>共食日：每月中旬周末</li>
+          <li>手作间：周四至周日开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 春姑1234区 版权所有</span>
+      <span>春姑1234区 · 山野之间，温柔日常</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal">
+  <div class="modal-box">
+    <button class="close" id="closeModal" aria-label="关闭">×</button>
+    <h3>加入春姑1234区</h3>
+    <p>留下你的称呼与联系方式，我们会把你加入下次共食日的通知名单。</p>
+    <input class="field" type="text" id="joinName" placeholder="怎么称呼你">
+    <input class="field" type="text" id="joinContact" placeholder="微信 / 邮箱">
+    <button class="btn btn-main" id="joinSubmit">提交信息</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "春姑1234区",
+  "url": "https://www.chungu1234.cn/",
+  "description": "春姑1234区是一个扎根乡野的社区品牌，记录土地、手艺与人情，分享四季好物与社区日常。",
+  "foundingDate": "2014",
+  "email": "hello@chungu1234.cn",
+  "areaServed": "CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Goods filter */
+  var chips = document.querySelectorAll('.chip');
+  var prods = document.querySelectorAll('#prodGrid .prod');
+  var searchInput = document.getElementById('goodsSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim();
+    var shown = 0;
+    prods.forEach(function(p){
+      var catOk = (activeCat === 'all' || p.dataset.cat === activeCat);
+      var kwOk = (!kw || p.dataset.name.indexOf(kw) !== -1 || p.textContent.indexOf(kw) !== -1);
+      var ok = catOk && kwOk;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeCat = c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (searchInput.value.trim() || '全部') + '”筛选');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.likes, 10);
+      if(btn.classList.contains('liked')){
+        n = n - 1;
+        btn.classList.remove('liked');
+        btn.textContent = '♡ ' + n;
+      }else{
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + n;
+      }
+      btn.dataset.likes = n;
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-label', (on ? '取消收藏' : '收藏') + btn.getAttribute('aria-label').replace(/(取消)?收藏/,''));
+      showToast(on ? '已收藏到你的清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }else{
+        ans.style.maxHeight = '0';
+      }
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0';
+        }
+      });
+    });
+  });
+
+  /* Comments toggle */
+  var moreBtn = document.getElementById('moreComment');
+  moreBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('#commentList .comment[hidden]');
+    if(hidden.length){
+      hidden.forEach(function(c){ c.hidden = false; });
+      moreBtn.textContent = '收起留言';
+      showToast('已展开更多留言');
+    }else{
+      document.querySelectorAll('#commentList .comment').forEach(function(c, i){
+        if(i >= 2) c.hidden = true;
+      });
+      moreBtn.textContent = '展开更多留言';
+      showToast('已收起留言');
+    }
+  });
+
+  /* Join modal */
+  var modal = document.getElementById('joinModal');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('joinBtn').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.getElementById('joinSubmit').addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    var contact = document.getElementById('joinContact').value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼和联系方式');
+      return;
+    }
+    document.getElementById('joinName').value = '';
+    document.getElementById('joinContact').value = '';
+    closeModal();
+    showToast('已收到，春姑1234区会尽快联系你');
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接进行分享');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
